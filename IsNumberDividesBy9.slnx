@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="IsNumberDividesBy9/IsNumberDividesBy9.vcxproj" Id="2716979e-e1f1-4735-aa30-e990e2ed59d9" />
+</Solution>
